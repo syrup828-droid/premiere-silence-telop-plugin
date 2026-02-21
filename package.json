@@ -1,0 +1,19 @@
+{
+  "name": "caption-fit",
+  "version": "1.0.0",
+  "description": "Premiere Pro キャプション位置自動整列プラグイン（UXP版）",
+  "main": "index.html",
+  "scripts": {
+    "lint": "echo 'No linter configured'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": [
+    "premiere-pro",
+    "uxp",
+    "caption",
+    "alignment",
+    "plugin"
+  ],
+  "author": "",
+  "license": "MIT"
+}
