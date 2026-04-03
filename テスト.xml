@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xmeml>
+<xmeml version="4">
+  <sequence>
+    <name>テスト シーケンス</name>
+    <duration>9000</duration>
+    <rate>
+      <timebase>30</timebase>
+      <ntsc>FALSE</ntsc>
+    </rate>
+    <timecode>
+      <rate>
+        <timebase>30</timebase>
+        <ntsc>FALSE</ntsc>
+      </rate>
+      <string>00:00:00:00</string>
+      <frame>0</frame>
+      <displayformat>NDF</displayformat>
+    </timecode>
+    <media>
+      <video>
+        <format>
+          <samplecharacteristics>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <width>1920</width>
+            <height>1080</height>
+            <anamorphic>FALSE</anamorphic>
+            <pixelaspectratio>square</pixelaspectratio>
+            <fielddominance>none</fielddominance>
+          </samplecharacteristics>
+        </format>
+        <track>
+          <clipitem id="video-clip-1">
+            <name>トーク部分1</name>
+            <duration>300</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>0</start>
+            <end>300</end>
+            <in>0</in>
+            <out>300</out>
+            <file id="file-1">
+              <name>撮影素材.mp4</name>
+              <pathurl>file://localhost/Users/editor/Movies/撮影素材.mp4</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>9000</duration>
+              <media>
+                <video>
+                  <samplecharacteristics>
+                    <rate>
+                      <timebase>30</timebase>
+                      <ntsc>FALSE</ntsc>
+                    </rate>
+                    <width>1920</width>
+                    <height>1080</height>
+                  </samplecharacteristics>
+                </video>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                </audio>
+              </media>
+            </file>
+          </clipitem>
+          <!-- 無音ギャップ: 300〜600 (10秒間 = 300フレーム) -->
+          <clipitem id="video-clip-2">
+            <name>トーク部分2</name>
+            <duration>450</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>600</start>
+            <end>1050</end>
+            <in>600</in>
+            <out>1050</out>
+            <file id="file-1"/>
+          </clipitem>
+          <!-- 短い無音ギャップ: 1050〜1053 (3フレーム = 閾値以下なのでカットしない) -->
+          <clipitem id="video-clip-3">
+            <name>トーク部分3</name>
+            <duration>200</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1053</start>
+            <end>1253</end>
+            <in>1053</in>
+            <out>1253</out>
+            <file id="file-1"/>
+          </clipitem>
+          <!-- 無音ギャップ: 1253〜1553 (10秒間 = 300フレーム) -->
+          <clipitem id="video-clip-4">
+            <name>トーク部分4</name>
+            <duration>600</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1553</start>
+            <end>2153</end>
+            <in>1553</in>
+            <out>2153</out>
+            <file id="file-1"/>
+          </clipitem>
+          <!-- 無音ギャップ: 2153〜2313 (160フレーム ≒ 5.3秒) -->
+          <clipitem id="video-clip-5">
+            <name>トーク部分5</name>
+            <duration>350</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2313</start>
+            <end>2663</end>
+            <in>2313</in>
+            <out>2663</out>
+            <file id="file-1"/>
+          </clipitem>
+          <!-- 雑音部分: 2663〜2693 (1秒間の環境音) -->
+          <clipitem id="video-clip-noise-1">
+            <name>雑音_環境音</name>
+            <duration>30</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2663</start>
+            <end>2693</end>
+            <in>2663</in>
+            <out>2693</out>
+            <file id="file-1"/>
+          </clipitem>
+          <!-- 無音ギャップ: 2693〜2893 (200フレーム ≒ 6.7秒) -->
+          <clipitem id="video-clip-6">
+            <name>トーク部分6</name>
+            <duration>500</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2893</start>
+            <end>3393</end>
+            <in>2893</in>
+            <out>3393</out>
+            <file id="file-1"/>
+          </clipitem>
+          <!-- 雑音部分: エアコンノイズ -->
+          <clipitem id="video-clip-noise-2">
+            <name>エアコン_ノイズ</name>
+            <duration>60</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3393</start>
+            <end>3453</end>
+            <in>3393</in>
+            <out>3453</out>
+            <file id="file-1"/>
+          </clipitem>
+          <clipitem id="video-clip-7">
+            <name>トーク部分7</name>
+            <duration>400</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3453</start>
+            <end>3853</end>
+            <in>3453</in>
+            <out>3853</out>
+            <file id="file-1"/>
+          </clipitem>
+          <!-- 短い間: 3853〜3857 (4フレーム = 閾値以下なのでカットしない) -->
+          <clipitem id="video-clip-8">
+            <name>トーク部分8</name>
+            <duration>550</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3857</start>
+            <end>4407</end>
+            <in>3857</in>
+            <out>4407</out>
+            <file id="file-1"/>
+          </clipitem>
+          <!-- 雑音: マイクタッチノイズ -->
+          <clipitem id="video-clip-noise-3">
+            <name>マイクタッチ_ノイズ</name>
+            <duration>15</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4407</start>
+            <end>4422</end>
+            <in>4407</in>
+            <out>4422</out>
+            <file id="file-1"/>
+          </clipitem>
+          <!-- 無音ギャップ: 4422〜4722 (300フレーム = 10秒) -->
+          <clipitem id="video-clip-9">
+            <name>トーク部分9（まとめ）</name>
+            <duration>700</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4722</start>
+            <end>5422</end>
+            <in>4722</in>
+            <out>5422</out>
+            <file id="file-1"/>
+          </clipitem>
+        </track>
+      </video>
+      <audio>
+        <format>
+          <samplecharacteristics>
+            <depth>16</depth>
+            <samplerate>48000</samplerate>
+          </samplecharacteristics>
+        </format>
+        <track>
+          <clipitem id="audio-clip-1">
+            <name>トーク部分1</name>
+            <duration>300</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>0</start>
+            <end>300</end>
+            <in>0</in>
+            <out>300</out>
+            <file id="file-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-2">
+            <name>トーク部分2</name>
+            <duration>450</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>600</start>
+            <end>1050</end>
+            <in>600</in>
+            <out>1050</out>
+            <file id="file-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-3">
+            <name>トーク部分3</name>
+            <duration>200</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1053</start>
+            <end>1253</end>
+            <in>1053</in>
+            <out>1253</out>
+            <file id="file-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-4">
+            <name>トーク部分4</name>
+            <duration>600</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1553</start>
+            <end>2153</end>
+            <in>1553</in>
+            <out>2153</out>
+            <file id="file-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-5">
+            <name>トーク部分5</name>
+            <duration>350</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2313</start>
+            <end>2663</end>
+            <in>2313</in>
+            <out>2663</out>
+            <file id="file-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <!-- 雑音クリップ（環境音） -->
+          <clipitem id="audio-clip-noise-1">
+            <name>雑音_環境音</name>
+            <duration>30</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2663</start>
+            <end>2693</end>
+            <in>2663</in>
+            <out>2693</out>
+            <file id="file-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-6">
+            <name>トーク部分6</name>
+            <duration>500</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2893</start>
+            <end>3393</end>
+            <in>2893</in>
+            <out>3393</out>
+            <file id="file-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <!-- 雑音クリップ（エアコンノイズ） -->
+          <clipitem id="audio-clip-noise-2">
+            <name>エアコン_ノイズ</name>
+            <duration>60</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3393</start>
+            <end>3453</end>
+            <in>3393</in>
+            <out>3453</out>
+            <file id="file-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-7">
+            <name>トーク部分7</name>
+            <duration>400</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3453</start>
+            <end>3853</end>
+            <in>3453</in>
+            <out>3853</out>
+            <file id="file-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-8">
+            <name>トーク部分8</name>
+            <duration>550</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3857</start>
+            <end>4407</end>
+            <in>3857</in>
+            <out>4407</out>
+            <file id="file-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <!-- 雑音クリップ（マイクタッチ） -->
+          <clipitem id="audio-clip-noise-3">
+            <name>マイクタッチ_ノイズ</name>
+            <duration>15</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4407</start>
+            <end>4422</end>
+            <in>4407</in>
+            <out>4422</out>
+            <file id="file-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-9">
+            <name>トーク部分9（まとめ）</name>
+            <duration>700</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4722</start>
+            <end>5422</end>
+            <in>4722</in>
+            <out>5422</out>
+            <file id="file-1"/>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+        </track>
+      </audio>
+    </media>
+  </sequence>
+</xmeml>

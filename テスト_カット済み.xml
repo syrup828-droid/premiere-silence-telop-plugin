@@ -1,0 +1,356 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmeml version="4">
+  <sequence>
+    <name>テスト シーケンス</name>
+    <duration>7554</duration>
+    <rate>
+      <timebase>30</timebase>
+      <ntsc>FALSE</ntsc>
+    </rate>
+    <timecode>
+      <rate>
+        <timebase>30</timebase>
+        <ntsc>FALSE</ntsc>
+      </rate>
+      <string>00:00:00:00</string>
+      <frame>0</frame>
+      <displayformat>NDF</displayformat>
+    </timecode>
+    <media>
+      <video>
+        <format>
+          <samplecharacteristics>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <width>1920</width>
+            <height>1080</height>
+            <anamorphic>FALSE</anamorphic>
+            <pixelaspectratio>square</pixelaspectratio>
+            <fielddominance>none</fielddominance>
+          </samplecharacteristics>
+        </format>
+        <track>
+          <clipitem id="video-clip-1">
+            <name>トーク部分1</name>
+            <duration>300</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>0</start>
+            <end>300</end>
+            <in>0</in>
+            <out>300</out>
+            <file id="file-1">
+              <name>撮影素材.mp4</name>
+              <pathurl>file://localhost/Users/editor/Movies/撮影素材.mp4</pathurl>
+              <rate>
+                <timebase>30</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>9000</duration>
+              <media>
+                <video>
+                  <samplecharacteristics>
+                    <rate>
+                      <timebase>30</timebase>
+                      <ntsc>FALSE</ntsc>
+                    </rate>
+                    <width>1920</width>
+                    <height>1080</height>
+                  </samplecharacteristics>
+                </video>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                </audio>
+              </media>
+            </file>
+          </clipitem>
+          
+          <clipitem id="video-clip-2">
+            <name>トーク部分2</name>
+            <duration>450</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>304</start>
+            <end>754</end>
+            <in>600</in>
+            <out>1050</out>
+            <file id="file-1" />
+          </clipitem>
+          
+          <clipitem id="video-clip-3">
+            <name>トーク部分3</name>
+            <duration>200</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>757</start>
+            <end>957</end>
+            <in>1053</in>
+            <out>1253</out>
+            <file id="file-1" />
+          </clipitem>
+          
+          <clipitem id="video-clip-4">
+            <name>トーク部分4</name>
+            <duration>600</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>961</start>
+            <end>1561</end>
+            <in>1553</in>
+            <out>2153</out>
+            <file id="file-1" />
+          </clipitem>
+          
+          <clipitem id="video-clip-5">
+            <name>トーク部分5</name>
+            <duration>350</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1565</start>
+            <end>1915</end>
+            <in>2313</in>
+            <out>2663</out>
+            <file id="file-1" />
+          </clipitem>
+          
+          <clipitem id="video-clip-6">
+            <name>トーク部分6</name>
+            <duration>500</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1889</start>
+            <end>2389</end>
+            <in>2893</in>
+            <out>3393</out>
+            <file id="file-1" />
+          </clipitem>
+          
+          <clipitem id="video-clip-7">
+            <name>トーク部分7</name>
+            <duration>344</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2389</start>
+            <end>2733</end>
+            <in>3453</in>
+            <out>3853</out>
+            <file id="file-1" />
+          </clipitem>
+          
+          <clipitem id="video-clip-8">
+            <name>トーク部分8</name>
+            <duration>550</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2737</start>
+            <end>3287</end>
+            <in>3857</in>
+            <out>4407</out>
+            <file id="file-1" />
+          </clipitem>
+          
+          <clipitem id="video-clip-9">
+            <name>トーク部分9（まとめ）</name>
+            <duration>700</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3276</start>
+            <end>3976</end>
+            <in>4722</in>
+            <out>5422</out>
+            <file id="file-1" />
+          </clipitem>
+        </track>
+      </video>
+      <audio>
+        <format>
+          <samplecharacteristics>
+            <depth>16</depth>
+            <samplerate>48000</samplerate>
+          </samplecharacteristics>
+        </format>
+        <track>
+          <clipitem id="audio-clip-1">
+            <name>トーク部分1</name>
+            <duration>300</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>0</start>
+            <end>300</end>
+            <in>0</in>
+            <out>300</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-2">
+            <name>トーク部分2</name>
+            <duration>450</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>304</start>
+            <end>754</end>
+            <in>600</in>
+            <out>1050</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-3">
+            <name>トーク部分3</name>
+            <duration>200</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>757</start>
+            <end>957</end>
+            <in>1053</in>
+            <out>1253</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-4">
+            <name>トーク部分4</name>
+            <duration>600</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>961</start>
+            <end>1561</end>
+            <in>1553</in>
+            <out>2153</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-5">
+            <name>トーク部分5</name>
+            <duration>350</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1565</start>
+            <end>1915</end>
+            <in>2313</in>
+            <out>2663</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          
+          <clipitem id="audio-clip-6">
+            <name>トーク部分6</name>
+            <duration>500</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1889</start>
+            <end>2389</end>
+            <in>2893</in>
+            <out>3393</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          
+          <clipitem id="audio-clip-7">
+            <name>トーク部分7</name>
+            <duration>344</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2389</start>
+            <end>2733</end>
+            <in>3453</in>
+            <out>3853</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="audio-clip-8">
+            <name>トーク部分8</name>
+            <duration>550</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2737</start>
+            <end>3287</end>
+            <in>3857</in>
+            <out>4407</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          
+          <clipitem id="audio-clip-9">
+            <name>トーク部分9（まとめ）</name>
+            <duration>700</duration>
+            <rate>
+              <timebase>30</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3276</start>
+            <end>3976</end>
+            <in>4722</in>
+            <out>5422</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+        </track>
+      </audio>
+    </media>
+  </sequence>
+</xmeml>
